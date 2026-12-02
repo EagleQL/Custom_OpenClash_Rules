@@ -4,3 +4,5 @@ DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,tailscale.com
 # Golang
 DOMAIN-SUFFIX,golang.org
+# Mumo
+DOMAIN-SUFFIX,mumo.chat
