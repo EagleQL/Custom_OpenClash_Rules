@@ -1,1 +1,8 @@
+# Claude / Anthropic extra domains
 DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.gg
+DOMAIN-SUFFIX,anthropic.ai
+# Cloudflare Turnstile / human verification shared by Claude & ChatGPT
+DOMAIN,challenges.cloudflare.com
