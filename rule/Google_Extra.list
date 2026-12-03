@@ -1,0 +1,4 @@
+# Google AI / Cloud Code
+DOMAIN-KEYWORD,cloudcode
+# Google Meet 媒体/TURN 网段
+IP-CIDR,142.250.82.0/24,no-resolve

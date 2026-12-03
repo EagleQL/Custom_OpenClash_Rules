@@ -1,8 +1,8 @@
-# Google extra
-DOMAIN-SUFFIX,googleapis.com
 # Tailscale
 DOMAIN-SUFFIX,tailscale.com
 # Golang
 DOMAIN-SUFFIX,golang.org
 # Mumo
 DOMAIN-SUFFIX,mumo.chat
+# OneDrive (Microsoft 直连兜底)
+DOMAIN-SUFFIX,onedrive.live.com
