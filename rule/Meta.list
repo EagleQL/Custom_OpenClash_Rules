@@ -1,13 +1,24 @@
-# meta
+# meta & muse
 # edit by moli
 
 DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,vibes.ai
 
 # facebook
 DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,facebook-hardware.com
 DOMAIN-SUFFIX,facebook.ai
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
 
 # quest
 DOMAIN-SUFFIX,oculus.com
@@ -17,7 +28,6 @@ DOMAIN-SUFFIX,oculuscdn.com
 DOMAIN-SUFFIX,mobilefuse.com
 DOMAIN-SUFFIX,smaato.net
 DOMAIN-SUFFIX,amazon-adsystem.com
-DOMAIN-SUFFIX,smaato.net
 DOMAIN-SUFFIX,dewrain.life
 DOMAIN-SUFFIX,kochava.com
 DOMAIN-SUFFIX,talkatone.com
@@ -28,7 +38,5 @@ IP-CIDR,67.199.150.77/32,no-resolve
 IP-CIDR,18.67.209.35/32,no-resolve
 IP-CIDR,34.1.206.116/32,no-resolve
 IP-CIDR,34.144.246.101/32,no-resolve
-IP-CIDR,18.67.209.35/32,no-resolve
-IP-CIDR,34.1.206.116/32,no-resolve
 
 
