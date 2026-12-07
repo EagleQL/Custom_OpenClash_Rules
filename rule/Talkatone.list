@@ -15,6 +15,17 @@ DOMAIN-SUFFIX,kochava.com
 DOMAIN-SUFFIX,inmobi.com
 DOMAIN-SUFFIX,inner-active.mobi
 
+# Talkatone XMPP / relay / signaling IP ranges (bare-IP :5222 / API connections)
+IP-CIDR,205.164.56.0/24,no-resolve
+IP-CIDR,69.46.75.0/24,no-resolve
+IP-CIDR,23.19.73.0/24,no-resolve
+IP-CIDR,23.19.67.0/24,no-resolve
+IP-CIDR,23.235.228.0/24,no-resolve
+IP-CIDR,72.18.158.0/24,no-resolve
+IP-CIDR,216.172.154.0/24,no-resolve
+IP-CIDR,50.117.13.0/24,no-resolve
+IP-CIDR,198.24.186.0/24,no-resolve
+
 # Talkatone direct IPs (migrated from Meta.list)
 IP-CIDR,13.52.30.139/32,no-resolve
 IP-CIDR,67.199.150.77/32,no-resolve
