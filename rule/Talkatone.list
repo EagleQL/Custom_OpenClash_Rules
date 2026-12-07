@@ -1,0 +1,23 @@
+# Talkatone
+# Core signaling, API & web domains
+DOMAIN-SUFFIX,tktn.be
+DOMAIN-SUFFIX,tktn.at
+DOMAIN-SUFFIX,talkatone.com
+
+# Auxiliary / analytics / risk-control domains
+DOMAIN-SUFFIX,agkn.com
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,mobilefuse.com
+DOMAIN-SUFFIX,smaato.net
+DOMAIN-SUFFIX,amazon-adsystem.com
+DOMAIN-SUFFIX,dewrain.life
+DOMAIN-SUFFIX,kochava.com
+DOMAIN-SUFFIX,inmobi.com
+DOMAIN-SUFFIX,inner-active.mobi
+
+# Talkatone direct IPs (migrated from Meta.list)
+IP-CIDR,13.52.30.139/32,no-resolve
+IP-CIDR,67.199.150.77/32,no-resolve
+IP-CIDR,18.67.209.35/32,no-resolve
+IP-CIDR,34.1.206.116/32,no-resolve
+IP-CIDR,34.144.246.101/32,no-resolve
