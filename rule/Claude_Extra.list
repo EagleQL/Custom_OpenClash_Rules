@@ -6,3 +6,9 @@ DOMAIN-SUFFIX,claude.gg
 DOMAIN-SUFFIX,anthropic.ai
 # Cloudflare Turnstile / human verification shared by Claude & ChatGPT
 DOMAIN,challenges.cloudflare.com
+# Claude telemetry / feature flags / auxiliary domains
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,statsig.com
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claudemcpcontent.com
