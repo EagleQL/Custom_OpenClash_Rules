@@ -1,0 +1,9 @@
+# Stripchat 主站与静态资源
+DOMAIN-SUFFIX,stripchat.com
+DOMAIN-SUFFIX,stripchat.global
+DOMAIN-SUFFIX,stripchatgirls.com
+DOMAIN-SUFFIX,stripchat.live
+DOMAIN-SUFFIX,strpst.com
+DOMAIN-SUFFIX,stripst.com
+# Stripchat 视频流 CDN
+DOMAIN-KEYWORD,doppiocdn
