@@ -12,3 +12,6 @@ DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claudemcpcontent.com
+
+# xw-rule-guard auto-added (2026-12-14, community_sync)
+DOMAIN-SUFFIX,claude.site
