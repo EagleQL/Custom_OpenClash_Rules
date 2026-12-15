@@ -1,0 +1,3 @@
+# US regional routing ruleset (managed by xw-rule-guard)
+# Domains blocked on HK/default nodes that require US/clean IP routing.
+DOMAIN,placeholder.region-us.invalid
