@@ -7,3 +7,6 @@ DOMAIN-SUFFIX,duckduckgo.com
 
 # xw-rule-guard auto-added (2026-12-15, browser_immediate)
 DOMAIN-SUFFIX,smsonline.cloud
+
+# xw-rule-guard auto-added (2026-12-15, browser_immediate)
+DOMAIN-SUFFIX,mistral.ai
