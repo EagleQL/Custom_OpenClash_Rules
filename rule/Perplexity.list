@@ -1,3 +1,7 @@
 # Perplexity
 # edit by moli
 DOMAIN-SUFFIX,perplexity.ai
+
+# xw-rule-guard auto-added (2026-12-15, community_sync)
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,perplexity.com
