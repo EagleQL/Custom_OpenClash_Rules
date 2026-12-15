@@ -1,0 +1,3 @@
+# SG regional routing ruleset (managed by xw-rule-guard)
+# Domains requiring Singapore regional routing.
+DOMAIN,placeholder.region-sg.invalid
