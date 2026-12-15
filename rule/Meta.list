@@ -44,3 +44,6 @@ DOMAIN-SUFFIX,wa.me
 # quest
 DOMAIN-SUFFIX,oculus.com
 DOMAIN-SUFFIX,oculuscdn.com
+
+# xw-rule-guard auto-added (2026-12-15, community_sync)
+DOMAIN-SUFFIX,facebool.com
