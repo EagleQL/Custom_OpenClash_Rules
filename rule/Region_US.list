@@ -13,3 +13,6 @@ DOMAIN-SUFFIX,mistral.ai
 
 # xw-rule-guard auto-added (2026-12-15, browser_immediate)
 DOMAIN-SUFFIX,cerebras.ai
+
+# xw-rule-guard auto-added (2026-12-15, traffic_monitor)
+DOMAIN-SUFFIX,devontechnologies.com
