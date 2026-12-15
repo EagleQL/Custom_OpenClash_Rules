@@ -3,3 +3,7 @@ DOMAIN-SUFFIX,sora.com
 
 # xw-rule-guard auto-added (2026-12-14, community_sync)
 DOMAIN-SUFFIX,searchgpt.com
+
+# xw-rule-guard auto-added (2026-12-15, community_sync)
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,chatgpt-staging.com
