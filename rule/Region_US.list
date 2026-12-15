@@ -1,3 +1,6 @@
 # US regional routing ruleset (managed by xw-rule-guard)
 # Domains blocked on HK/default nodes that require US/clean IP routing.
 DOMAIN,placeholder.region-us.invalid
+
+# xw-rule-guard auto-added (2026-12-15, traffic_monitor)
+DOMAIN-SUFFIX,duckduckgo.com
