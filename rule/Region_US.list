@@ -19,3 +19,6 @@ DOMAIN-SUFFIX,devontechnologies.com
 
 # xw-rule-guard auto-added (2026-12-16, traffic_monitor)
 DOMAIN-SUFFIX,groq.com
+
+# xw-rule-guard auto-added (2026-12-16, browser_immediate)
+DOMAIN-SUFFIX,saily.com
