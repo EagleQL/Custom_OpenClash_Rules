@@ -25,3 +25,6 @@ DOMAIN-SUFFIX,saily.com
 
 # xw-rule-guard auto-added (2026-12-16, traffic_monitor)
 DOMAIN-SUFFIX,moz.com
+
+# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
+DOMAIN-SUFFIX,techspot.com
