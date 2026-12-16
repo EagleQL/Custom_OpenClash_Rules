@@ -16,3 +16,6 @@ DOMAIN-SUFFIX,cerebras.ai
 
 # xw-rule-guard auto-added (2026-12-15, traffic_monitor)
 DOMAIN-SUFFIX,devontechnologies.com
+
+# xw-rule-guard auto-added (2026-12-16, traffic_monitor)
+DOMAIN-SUFFIX,groq.com
