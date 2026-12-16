@@ -31,3 +31,6 @@ DOMAIN-SUFFIX,techspot.com
 
 # xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,privateai.solutions
+
+# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
+DOMAIN-SUFFIX,mo.gov
