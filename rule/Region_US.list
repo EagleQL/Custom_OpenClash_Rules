@@ -40,3 +40,6 @@ DOMAIN-SUFFIX,wkyufm.org
 
 # xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,seclists.org
+
+# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
+DOMAIN-SUFFIX,trytex.ai
