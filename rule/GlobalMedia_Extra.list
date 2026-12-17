@@ -11,3 +11,6 @@ DOMAIN-SUFFIX,doppiostreams.com
 
 # xw-rule-guard auto-added (2026-12-15, traffic_monitor)
 DOMAIN-SUFFIX,theguardian.com
+
+# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
+DOMAIN-SUFFIX,nytimes.com
