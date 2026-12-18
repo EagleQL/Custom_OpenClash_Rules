@@ -14,3 +14,6 @@ DOMAIN-SUFFIX,theguardian.com
 
 # xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,nytimes.com
+
+# xw-rule-guard auto-added (2026-12-19, traffic_monitor)
+DOMAIN-SUFFIX,apnews.com
