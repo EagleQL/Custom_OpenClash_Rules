@@ -52,3 +52,6 @@ DOMAIN-SUFFIX,mopan.ai
 
 # xw-rule-guard auto-added (2026-12-18, traffic_monitor)
 DOMAIN-SUFFIX,theintercept.com
+
+# xw-rule-guard auto-added (2026-12-18, traffic_monitor)
+DOMAIN-SUFFIX,dnsleak.dev
