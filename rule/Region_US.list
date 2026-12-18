@@ -46,3 +46,6 @@ DOMAIN-SUFFIX,trytex.ai
 
 # xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,devinapps.com
+
+# xw-rule-guard auto-added (2026-12-18, traffic_monitor)
+DOMAIN-SUFFIX,mopan.ai
