@@ -61,3 +61,6 @@ DOMAIN-SUFFIX,mlnews.fyi
 
 # xw-rule-guard auto-added (2026-12-19, traffic_monitor)
 DOMAIN-SUFFIX,screenpi.pe
+
+# xw-rule-guard auto-added (2026-12-19, traffic_monitor)
+DOMAIN-SUFFIX,ssrn.com
