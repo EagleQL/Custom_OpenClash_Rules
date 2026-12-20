@@ -1,3 +1,2 @@
-# JP regional routing ruleset (managed by xw-rule-guard)
-# Domains requiring Japan regional routing.
+# Managed by proxy-sub-manager (own_region_jp_f0a968)
 DOMAIN,placeholder.region-jp.invalid

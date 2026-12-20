@@ -1,78 +1,28 @@
-# US regional routing ruleset (managed by xw-rule-guard)
-# Domains blocked on HK/default nodes that require US/clean IP routing.
+# Managed by proxy-sub-manager (own_region_us_95d040)
 DOMAIN,placeholder.region-us.invalid
-
-# xw-rule-guard auto-added (2026-12-15, traffic_monitor)
 DOMAIN-SUFFIX,duckduckgo.com
-
-# xw-rule-guard auto-added (2026-12-15, browser_immediate)
 DOMAIN-SUFFIX,smsonline.cloud
-
-# xw-rule-guard auto-added (2026-12-15, browser_immediate)
 DOMAIN-SUFFIX,mistral.ai
-
-# xw-rule-guard auto-added (2026-12-15, browser_immediate)
 DOMAIN-SUFFIX,cerebras.ai
-
-# xw-rule-guard auto-added (2026-12-15, traffic_monitor)
 DOMAIN-SUFFIX,devontechnologies.com
-
-# xw-rule-guard auto-added (2026-12-16, traffic_monitor)
 DOMAIN-SUFFIX,groq.com
-
-# xw-rule-guard auto-added (2026-12-16, browser_immediate)
 DOMAIN-SUFFIX,saily.com
-
-# xw-rule-guard auto-added (2026-12-16, traffic_monitor)
 DOMAIN-SUFFIX,moz.com
-
-# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,techspot.com
-
-# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,privateai.solutions
-
-# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,mo.gov
-
-# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,wkyufm.org
-
-# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,seclists.org
-
-# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,trytex.ai
-
-# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,devinapps.com
-
-# xw-rule-guard auto-added (2026-12-18, traffic_monitor)
 DOMAIN-SUFFIX,mopan.ai
-
-# xw-rule-guard auto-added (2026-12-18, traffic_monitor)
 DOMAIN-SUFFIX,theintercept.com
-
-# xw-rule-guard auto-added (2026-12-18, traffic_monitor)
 DOMAIN-SUFFIX,dnsleak.dev
-
-# xw-rule-guard auto-added (2026-12-19, traffic_monitor)
 DOMAIN-SUFFIX,mlnews.fyi
-
-# xw-rule-guard auto-added (2026-12-19, traffic_monitor)
 DOMAIN-SUFFIX,screenpi.pe
-
-# xw-rule-guard auto-added (2026-12-19, traffic_monitor)
 DOMAIN-SUFFIX,ssrn.com
-
-# xw-rule-guard auto-added (2026-12-20, traffic_monitor)
 DOMAIN-SUFFIX,pure-effect.org
-
-# xw-rule-guard auto-added (2026-12-20, traffic_monitor)
 DOMAIN-SUFFIX,wisdomtable.ai
-
-# xw-rule-guard auto-added (2026-12-20, traffic_monitor)
 DOMAIN-SUFFIX,pollstar.com
-
-# xw-rule-guard auto-added (2026-12-20, traffic_monitor)
 DOMAIN-SUFFIX,moonbit365.com
+DOMAIN-SUFFIX,amazon.com

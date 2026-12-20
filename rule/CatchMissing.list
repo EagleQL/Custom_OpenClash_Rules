@@ -1,17 +1,6 @@
-# --- Google ---
-
-# Google SQL
+# Managed by proxy-sub-manager (own_catchmissing_2eba1e)
 IP-CIDR,34.82.155.0/24,no-resolve
-
-# joyflow Co.
 DOMAIN-SUFFIX,getmyhome.ai
-
-# 字节跳动 IDE trae
 DOMAIN-SUFFIX,trae.ai
-
-# Jetbrains
 DOMAIN-SUFFIX,jetbrains.com
-
-# Google extra
 DOMAIN-SUFFIX,googleapis.com
-

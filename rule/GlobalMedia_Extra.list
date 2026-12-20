@@ -1,19 +1,12 @@
-# Stripchat 主站与静态资源
+# Managed by proxy-sub-manager (own_globalmedia_extra_332a23)
 DOMAIN-SUFFIX,stripchat.com
 DOMAIN-SUFFIX,stripchat.global
 DOMAIN-SUFFIX,stripchatgirls.com
 DOMAIN-SUFFIX,stripchat.live
 DOMAIN-SUFFIX,strpst.com
 DOMAIN-SUFFIX,stripst.com
-# Stripchat 视频流 CDN
 DOMAIN-KEYWORD,doppiocdn
 DOMAIN-SUFFIX,doppiostreams.com
-
-# xw-rule-guard auto-added (2026-12-15, traffic_monitor)
 DOMAIN-SUFFIX,theguardian.com
-
-# xw-rule-guard auto-added (2026-12-17, traffic_monitor)
 DOMAIN-SUFFIX,nytimes.com
-
-# xw-rule-guard auto-added (2026-12-19, traffic_monitor)
 DOMAIN-SUFFIX,apnews.com

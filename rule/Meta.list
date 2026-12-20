@@ -1,6 +1,4 @@
-# meta & muse
-# edit by moli
-
+# Managed by proxy-sub-manager (own_meta_818b06)
 DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,atmeta.com
@@ -11,8 +9,6 @@ DOMAIN-SUFFIX,ecto1usercontent.com
 DOMAIN-SUFFIX,meta-agents-apps.workers.dev
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,vibes.ai
-
-# facebook & messenger
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,facebook-hardware.com
@@ -27,23 +23,15 @@ DOMAIN-SUFFIX,fbpigeon.com
 DOMAIN-SUFFIX,fbthirdpartypixel.com
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,m.me
-
-# instagram & threads
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,ig.me
 DOMAIN-SUFFIX,igcdn.com
 DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,threads.com
-
-# whatsapp
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,wa.me
-
-# quest
 DOMAIN-SUFFIX,oculus.com
 DOMAIN-SUFFIX,oculuscdn.com
-
-# xw-rule-guard auto-added (2026-12-15, community_sync)
 DOMAIN-SUFFIX,facebool.com

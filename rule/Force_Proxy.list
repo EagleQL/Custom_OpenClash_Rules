@@ -1,8 +1,5 @@
-# Tailscale
+# Managed by proxy-sub-manager (own_force_proxy_e837ab)
 DOMAIN-SUFFIX,tailscale.com
-# Golang
 DOMAIN-SUFFIX,golang.org
-# Mumo
 DOMAIN-SUFFIX,mumo.chat
-# OneDrive (Microsoft 直连兜底)
 DOMAIN-SUFFIX,onedrive.live.com

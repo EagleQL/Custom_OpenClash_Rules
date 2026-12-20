@@ -1,3 +1,2 @@
-# SG regional routing ruleset (managed by xw-rule-guard)
-# Domains requiring Singapore regional routing.
+# Managed by proxy-sub-manager (own_region_sg_66900e)
 DOMAIN,placeholder.region-sg.invalid

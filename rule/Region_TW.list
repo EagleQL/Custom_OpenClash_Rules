@@ -1,3 +1,2 @@
-# TW regional routing ruleset (managed by xw-rule-guard)
-# Domains requiring Taiwan regional routing.
+# Managed by proxy-sub-manager (own_region_tw_5e5c5c)
 DOMAIN,placeholder.region-tw.invalid

@@ -1,17 +1,13 @@
-# Claude / Anthropic extra domains
+# Managed by proxy-sub-manager (own_claude_extra_d74f85)
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claude.gg
 DOMAIN-SUFFIX,anthropic.ai
-# Cloudflare Turnstile / human verification shared by Claude & ChatGPT
 DOMAIN,challenges.cloudflare.com
-# Claude telemetry / feature flags / auxiliary domains
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claudemcpcontent.com
-
-# xw-rule-guard auto-added (2026-12-14, community_sync)
 DOMAIN-SUFFIX,claude.site
